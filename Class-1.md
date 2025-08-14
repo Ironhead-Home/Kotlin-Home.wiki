@@ -7,3 +7,7 @@
 1. Take Kotlin tour - https://kotlinlang.org/docs/kotlin-tour-welcome.html
 2. Kotlin playground - https://play.kotlinlang.org/
 3. Kotlin Koans - https://play.kotlinlang.org/koans/Introduction/Hello,%20world!/Task.kt
+
+## Others
+1. From Java to Kotlin - https://fabiomsr.github.io/from-java-to-kotlin/
+2. From Java to Kotlin - https://github.com/amitshekhariitbhu/from-java-to-kotlin
