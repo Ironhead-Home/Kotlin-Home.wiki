@@ -33,7 +33,7 @@
     * Null safety is one of the major advantage of Kotlin over Java.
 
 ## Recommendation
-NotebookLM is your best companion to study a programming language (live demo).
+[NotebookLM](https://notebooklm.google.com/) is your best companion to study a programming language (live demo).
 
 ## Next Goal
   * Complete the exercise of **`Start beginner Kotlin tour`**.
