@@ -1,6 +1,5 @@
 ## Review
-  * Function - Named arguments
-  * Function - Default arguments
+  * Function 
   * String Template
 
 ## Next Steps
