@@ -8,6 +8,6 @@
 
 ## Next Steps
   * 練英文盲打
-  * Smart casts
-  * Sealed classes
+  * [Smart casts](https://play.kotlinlang.org/koans/Classes/Smart%20casts/Task.kt)
+  * [Sealed classes](https://play.kotlinlang.org/koans/Classes/Sealed%20classes/Task.kt)
   * Run the codelab of creating your first Android app - https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app#0
