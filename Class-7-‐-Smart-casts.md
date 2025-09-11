@@ -1,4 +1,5 @@
 ## Review 
+  * 英文盲打
   * Smart casts
   * Sealed classes
   * Your first Android app
