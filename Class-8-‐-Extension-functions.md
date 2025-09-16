@@ -13,4 +13,4 @@
   * [For loop](https://play.kotlinlang.org/koans/Conventions/For%20loop/Task.kt)
   * Android app practice 
     * UI mock-up: https://drive.google.com/file/d/12AhH9Q3fA0DehnZQEXtsJ5fjWCpaRNke/view?usp=sharing
-    *   
+ 
