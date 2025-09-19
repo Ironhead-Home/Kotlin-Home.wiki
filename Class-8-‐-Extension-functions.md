@@ -13,4 +13,6 @@
   * [For loop](https://play.kotlinlang.org/koans/Conventions/For%20loop/Task.kt)
   * Android app practice 
     * UI mock-up: https://drive.google.com/file/d/12AhH9Q3fA0DehnZQEXtsJ5fjWCpaRNke/view?usp=sharing
- 
+    * Commit the project to GitHub
+      * [Adding locally hosted code to GitHub](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github) 
+      * Choose [GitHub Desktop](https://docs.github.com/en/desktop/adding-and-cloning-repositories/adding-a-repository-from-your-local-computer-to-github-desktop)
