@@ -17,4 +17,5 @@
       * gpa score x 3 for female, x 2 for male
       * Filter out the student whose name length > 5
       * Sort by the gpa score by decending 
+    * Commit the last Android app to GitHub by branch
   * [All Any and other predicates](https://play.kotlinlang.org/koans/Collections/All%20Any%20and%20other%20predicates/Task.kt)
