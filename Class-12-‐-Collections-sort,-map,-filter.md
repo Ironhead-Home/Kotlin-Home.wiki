@@ -13,7 +13,7 @@
   * 英文盲打 (https://www.typingtest.com/) - 至少average in easy mode
   * Homework 
     * * How to change [the invoke()](https://play.kotlinlang.org/koans/Conventions/Invoke/Task.kt) to a normal function which can increase the numberOfInvocations by 1
-    * Change the GPA calculator to get the results that complies the criteria as follows:
+    * Change the GPA calculator to get the results that complies the criteria as follows at the same time:
       * gpa score x 3 for female, x 2 for male
       * Filter out the student whose name length > 5
       * Sort by the gpa score by decending 
